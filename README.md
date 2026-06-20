@@ -49,8 +49,7 @@ The system never makes the final call — it surfaces possibilities, trade-offs,
 ## Repository Structure
 
 ```
-career-path/
-├── frontend/     # UI code
+career-path/     # UI code
 ├── backend/      # NLP test scripts (trait extraction prototypes)
 └── README.md
 ```
@@ -67,7 +66,6 @@ git clone https://github.com/jiya-talreja/career-path-.git
 cd career-path-
 
 # Frontend
-cd frontend
 npm install
 npm run dev
 
